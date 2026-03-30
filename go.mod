@@ -1,6 +1,6 @@
 module github.com/tdewolff/canvas
 
-go 1.24.1
+go 1.25.0
 
 require (
 	fyne.io/fyne/v2 v2.5.5
@@ -24,8 +24,8 @@ require (
 	github.com/tdewolff/parse/v2 v2.7.22
 	github.com/tdewolff/test v1.0.11
 	github.com/wcharczuk/go-chart/v2 v2.1.2
-	golang.org/x/image v0.26.0
-	golang.org/x/text v0.24.0
+	golang.org/x/image v0.38.0
+	golang.org/x/text v0.35.0
 	gonum.org/v1/plot v0.16.0
 )
 
